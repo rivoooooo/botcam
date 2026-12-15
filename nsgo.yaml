@@ -1,0 +1,28 @@
+name: BotCam
+id: dev.nsgo.botcam
+version: 0.1.0
+appearance: dark
+
+apple:
+  info:
+    NSCameraUsageDescription: BotCam uses the front camera to track your face position so the avatar looks at you and detects hand-grab gestures to toss a ball.
+    NSLocalNetworkUsageDescription: BotCam pairs your phone and desktop over local WebSocket to sync AI agent states and avatar interactions.
+    NSMotionUsageDescription: BotCam uses the gyroscope and accelerometer so physics balls roll, fall, and collide across the screen as you tilt your device.
+
+android:
+  permissions:
+    - CAMERA
+  uses_cleartext_traffic: true
+  loopback_cleartext: true
+
+windows:
+  device_capabilities: [webcam]
+
+dev:
+  target: native
+  hot_reload: true
+
+build:
+  output: dist
+  open: false
+  targets: [linux_x64, android_arm64, web, macos_arm64, windows_x64]

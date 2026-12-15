@@ -1,0 +1,6 @@
+.nsgo/
+dist/
+*.apk
+*.AppImage
+*.deb
+*.pkg.tar.gz
